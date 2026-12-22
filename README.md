@@ -34,7 +34,7 @@ If you're deploying this server to a completely different domain, then you'll ha
 
 ### Develop locally
 
-To develop locally, you can run `npm start` and then connect to the local server at `ws://localhost:8787`.
+To develop locally, you can run `npm start` and then connect to the local server at `ws://localhost:8080`.
 
 ### Deploy to production
 
@@ -42,7 +42,7 @@ To deploy to production, you can run `npm run deploy` and then connect to the pr
 
 ## Show us what you made!
 
-We'd love to see what you create with this. Tweet us [@cloudflaredev](https://twitter.com/cloudflaredev) and let us know what you're building!
+We'd love to see what you create with this. Tweet us [@cloudflaredev](https://github.com/Edgarruiz8585/cloudflaredev) and let us know what you're building!
 
 ## Thanks
 
